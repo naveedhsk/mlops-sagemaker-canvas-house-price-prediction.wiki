@@ -74,7 +74,7 @@ Deployed on AWS EC2 / local machine
 
 1️⃣ Clone the repo:
 
-git clone https://github.com/yourusername/house-price-prediction-sagemaker-canvas.git
+git clone https://github.com/naveedhsk/mlops-sagemaker-canvas-house-price-prediction.git
 
 cd house-price-prediction-sagemaker-canvas
 
